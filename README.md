@@ -1,54 +1,99 @@
-# To-Do List Management System (C++)
+# 📝 To-Do List Management System (C++)
 
-## About the Project
-A simple console-based To-Do List Management System developed using C++. This project helps users manage their daily tasks through a menu-driven interface.
+A console-based To-Do List Management System developed using C++. This project helps users organize daily tasks, track their progress, and manage their work efficiently.
 
-## Features
-- Add new tasks
-- View all tasks
-- Mark tasks as completed
-- Delete tasks
-- Search tasks by ID
-- Save tasks using file handling
-- Load previously saved tasks when the program starts
+I created this project to practice C++ programming concepts, including functions, structures, vectors, and file handling.
 
-## Technologies Used
-- C++
-- File Handling
-- Structures
-- Vectors
-- Functions
+## 🚀 Features
 
-## How to Run
+### Version 1.0 – Basic Task Management
+- Add new tasks.
+- View all tasks.
+- Mark tasks as completed.
+- Delete tasks.
+- Search for tasks.
+- Save and load tasks using file handling.
 
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Make sure a C++ compiler (GCC/G++) is installed.
-4. Compile the program:
+### Version 2.0 – Advanced Task Management
+- Automatically generate unique task IDs.
+- Set task priorities (High, Medium, Low).
+- Organize tasks into categories (College, Personal, Work).
+- Add due dates to tasks.
+- Edit existing tasks.
+- Track completed and pending tasks.
+- Display task progress statistics.
+- Save and load task information automatically.
 
-```bash
-g++ todo.cpp -o todo.exe
+## 💻 Technologies Used
+
+- **Language:** C++
+- **Concepts:** Structures, Functions, Vectors, Loops, Conditional Statements
+- **File Handling:** Reading and writing data using files
+- **Compiler:** GCC (g++)
+
+## 📂 Project Structure
+
+```text
+To-Do-List-Management-System/
+│
+├── todo.cpp          # Version 1.0
+├── todo_v2.cpp       # Version 2.0
+├── README.md
+└── .gitignore
 ```
 
-5. Run the program:
+## ⚙️ How to Run
+
+### Prerequisites
+- GCC C++ compiler installed.
+- A code editor such as VS Code.
+
+### Run Version 1.0
+
+Compile:
 
 ```bash
+g++ todo.cpp -o todo
+```
+
+Run on Windows:
+
+```powershell
 .\todo.exe
 ```
 
-## Learning Outcomes
-- Understanding basic C++ programming
-- Working with structures and vectors
-- Implementing CRUD operations
-- Understanding file handling
-- Building menu-driven applications
+### Run Version 2.0
 
-## Future Improvements
-- Add task priority levels
-- Add deadlines and reminders
-- Develop a graphical user interface
-- Convert the application into a web-based task manager
-- Integrate a database
+Compile:
 
-## Author
-Created as a beginner C++ programming project.
+```bash
+g++ -std=c++17 todo_v2.cpp -o todo_v2
+```
+
+Run on Windows:
+
+```powershell
+.\todo_v2.exe
+```
+
+## 📚 What I Learned
+
+Through this project, I practised:
+
+- Writing and using functions in C++.
+- Working with structures and vectors.
+- Managing data through file handling.
+- Implementing CRUD operations (Create, Read, Update, Delete).
+- Organizing a project into different versions.
+- Using Git and GitHub for version control.
+
+## 🔮 Future Improvements
+
+- Develop a graphical user interface (GUI).
+- Build a web-based version.
+- Integrate a database for task storage.
+- Add reminders and notifications.
+
+
+
+Developed as a personal C++ learning project
