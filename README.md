@@ -1,99 +1,104 @@
-# 📝 To-Do List Management System (C++)
+# C++ To-Do List Management System
 
-A console-based To-Do List Management System developed using C++. This project helps users organize daily tasks, track their progress, and manage their work efficiently.
+A console-based task management application built using C++. This project started as a basic To-Do List and gradually evolved with additional task management features.
 
-I created this project to practice C++ programming concepts, including functions, structures, vectors, and file handling.
+## Features
 
-## 🚀 Features
+- Add and view tasks
+- Edit and delete tasks
+- Search tasks
+- Assign task priorities (High, Medium, Low)
+- Organize tasks into categories
+- Set task due dates
+- Track task completion progress
+- Manage task statuses
+- Filter and sort tasks
+- Dashboard with task statistics
 
-### Version 1.0 – Basic Task Management
-- Add new tasks.
-- View all tasks.
-- Mark tasks as completed.
-- Delete tasks.
-- Search for tasks.
-- Save and load tasks using file handling.
+## Project Versions
 
-### Version 2.0 – Advanced Task Management
-- Automatically generate unique task IDs.
-- Set task priorities (High, Medium, Low).
-- Organize tasks into categories (College, Personal, Work).
-- Add due dates to tasks.
-- Edit existing tasks.
-- Track completed and pending tasks.
-- Display task progress statistics.
-- Save and load task information automatically.
+### V1.0 – Basic To-Do List
+- Add tasks
+- View tasks
+- Mark tasks as completed
+- Delete tasks
+- Search tasks
+- Save tasks using file handling
 
-## 💻 Technologies Used
+### V2.0 – Enhanced Task Management
+- Automatic task IDs
+- Task priorities
+- Categories
+- Due dates
+- Edit existing tasks
+- Progress tracking
+- Improved file handling
 
-- **Language:** C++
-- **Concepts:** Structures, Functions, Vectors, Loops, Conditional Statements
-- **File Handling:** Reading and writing data using files
-- **Compiler:** GCC (g++)
+### V3.0 – Advanced Task Management
+- Task status management (To Do, In Progress, Completed)
+- Task filtering
+- Task sorting
+- Dashboard and task statistics
+- Improved input validation
+- Enhanced file handling
 
-## 📂 Project Structure
+*Note: V3.0 features are being implemented progressively.*
+
+## Technologies Used
+
+- C++
+- Structures
+- Vectors
+- Functions
+- File Handling
+- Basic Searching and Sorting
+
+## How to Run
+
+### Requirements
+- C++ compiler (G++ recommended)
+- C++17 support
+
+### Compile V3.0
+
+```bash
+g++ -std=c++17 todo_v3.cpp -o todo_v3
+```
+
+### Run
+
+On Windows PowerShell:
+
+```powershell
+.\todo_v3.exe
+```
+
+On Linux/macOS:
+
+```bash
+./todo_v3
+```
+
+## Project Structure
 
 ```text
-To-Do-List-Management-System/
+Cpp-ToDo-List/
 │
-├── todo.cpp          # Version 1.0
-├── todo_v2.cpp       # Version 2.0
+├── todo.cpp
+├── todo_v2.cpp
+├── todo_v3.cpp
 ├── README.md
 └── .gitignore
 ```
 
-## ⚙️ How to Run
+## Future Improvements
 
-### Prerequisites
-- GCC C++ compiler installed.
-- A code editor such as VS Code.
+- Graphical user interface
+- Database integration
+- Web-based task management application
+- User authentication
 
-### Run Version 1.0
+## About
 
-Compile:
+This project was created to practise C++ programming, problem-solving, data structures and file handling while developing a practical task management application.
 
-```bash
-g++ todo.cpp -o todo
-```
-
-Run on Windows:
-
-```powershell
-.\todo.exe
-```
-
-### Run Version 2.0
-
-Compile:
-
-```bash
-g++ -std=c++17 todo_v2.cpp -o todo_v2
-```
-
-Run on Windows:
-
-```powershell
-.\todo_v2.exe
-```
-
-## 📚 What I Learned
-
-Through this project, I practised:
-
-- Writing and using functions in C++.
-- Working with structures and vectors.
-- Managing data through file handling.
-- Implementing CRUD operations (Create, Read, Update, Delete).
-- Organizing a project into different versions.
-- Using Git and GitHub for version control.
-
-## 🔮 Future Improvements
-
-- Develop a graphical user interface (GUI).
-- Build a web-based version.
-- Integrate a database for task storage.
-- Add reminders and notifications.
-
-
-
-Developed as a personal C++ learning project
