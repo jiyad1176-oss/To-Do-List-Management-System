@@ -1,48 +1,47 @@
 # C++ To-Do List Management System
 
-A console-based task management application built using C++. This project started as a basic To-Do List and gradually evolved with additional task management features.
+A console-based task management application built using C++. This project has evolved through multiple versions, with each version introducing new features and improvements.
 
 ## Features
 
-- Add and view tasks
-- Edit and delete tasks
-- Search tasks
-- Assign task priorities (High, Medium, Low)
-- Organize tasks into categories
-- Set task due dates
-- Track task completion progress
-- Manage task statuses
-- Filter and sort tasks
-- Dashboard with task statistics
+- Add new tasks
+- View all tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Assign task categories
+- Set task priorities (High, Medium, Low)
+- Add due dates
+- View task summary
+- Automatic task ID generation
+- Input validation
 
 ## Project Versions
 
 ### V1.0 – Basic To-Do List
-- Add tasks
-- View tasks
+- Add and view tasks
 - Mark tasks as completed
-- Delete tasks
-- Search tasks
-- Save tasks using file handling
+- Delete and search tasks
+- Basic file handling
 
 ### V2.0 – Enhanced Task Management
 - Automatic task IDs
-- Task priorities
-- Categories
+- Task priorities and categories
 - Due dates
 - Edit existing tasks
 - Progress tracking
-- Improved file handling
 
 ### V3.0 – Advanced Task Management
-- Task status management (To Do, In Progress, Completed)
-- Task filtering
-- Task sorting
+- Task status management
+- Task filtering and sorting
 - Dashboard and task statistics
 - Improved input validation
-- Enhanced file handling
 
-*Note: V3.0 features are being implemented progressively.*
+### V4.0 – Improved Task Management
+- Add, view, edit and delete tasks
+- Mark tasks as completed
+- Task summary showing completed and pending tasks
+- Improved menu and input handling
 
 ## Technologies Used
 
@@ -50,55 +49,51 @@ A console-based task management application built using C++. This project starte
 - Structures
 - Vectors
 - Functions
-- File Handling
-- Basic Searching and Sorting
+- Loops and Conditional Statements
+- Input Validation
 
 ## How to Run
 
 ### Requirements
-- C++ compiler (G++ recommended)
+- G++ compiler
 - C++17 support
 
-### Compile V3.0
+### Compile V4.0
 
-```bash
-g++ -std=c++17 todo_v3.cpp -o todo_v3
+Windows PowerShell (using MSYS2 UCRT64):
+
+```powershell
+C:\msys64\ucrt64\bin\g++.exe -std=c++17 -Wall -Wextra todo_v4.cpp -o todo_v4.exe
 ```
 
 ### Run
 
-On Windows PowerShell:
-
 ```powershell
-.\todo_v3.exe
-```
-
-On Linux/macOS:
-
-```bash
-./todo_v3
+.\todo_v4.exe
 ```
 
 ## Project Structure
 
 ```text
-Cpp-ToDo-List/
-│
+To-Do-List-Management-System/
 ├── todo.cpp
 ├── todo_v2.cpp
 ├── todo_v3.cpp
+├── todo_v4.cpp
 ├── README.md
 └── .gitignore
 ```
 
 ## Future Improvements
 
+- Save tasks permanently using file handling
+- Search and filter tasks
 - Graphical user interface
 - Database integration
 - Web-based task management application
-- User authentication
 
 ## About
 
-This project was created to practise C++ programming, problem-solving, data structures and file handling while developing a practical task management application.
+This project was created to practise C++ programming, problem-solving and data structures while building a practical task management application.
 
+**Note:** V4.0 currently stores tasks in memory. Tasks are not saved after the program exits.
