@@ -15,6 +15,7 @@ A console-based task management application built using C++. This project has ev
 - View task summary
 - Automatic task ID generation
 - Input validation
+- Automatically save and load tasks using file handling (V5.0)
 
 ## Project Versions
 
@@ -43,12 +44,19 @@ A console-based task management application built using C++. This project has ev
 - Task summary showing completed and pending tasks
 - Improved menu and input handling
 
+### V5.0 – Permanent File Storage
+- Automatically save tasks to a text file
+- Load previously saved tasks when the program starts
+- Automatically update saved data when tasks are added, edited, deleted or completed
+- Preserve tasks even after the program exits
+
 ## Technologies Used
 
 - C++
 - Structures
 - Vectors
 - Functions
+- File Handling (`fstream`)
 - Loops and Conditional Statements
 - Input Validation
 
@@ -58,19 +66,21 @@ A console-based task management application built using C++. This project has ev
 - G++ compiler
 - C++17 support
 
-### Compile V4.0
+### Compile V5.0
 
 Windows PowerShell (using MSYS2 UCRT64):
 
 ```powershell
-C:\msys64\ucrt64\bin\g++.exe -std=c++17 -Wall -Wextra todo_v4.cpp -o todo_v4.exe
+C:\msys64\ucrt64\bin\g++.exe -std=c++17 -Wall -Wextra todo_v5.cpp -o todo_v5.exe
 ```
 
 ### Run
 
 ```powershell
-.\todo_v4.exe
+.\todo_v5.exe
 ```
+
+**Note:** V5.0 automatically creates `tasks_v5.txt` to store saved tasks. Keep this file in the same folder as the executable when running the program.
 
 ## Project Structure
 
@@ -80,13 +90,13 @@ To-Do-List-Management-System/
 ├── todo_v2.cpp
 ├── todo_v3.cpp
 ├── todo_v4.cpp
+├── todo_v5.cpp
 ├── README.md
 └── .gitignore
 ```
 
 ## Future Improvements
 
-- Save tasks permanently using file handling
 - Search and filter tasks
 - Graphical user interface
 - Database integration
@@ -95,5 +105,3 @@ To-Do-List-Management-System/
 ## About
 
 This project was created to practise C++ programming, problem-solving and data structures while building a practical task management application.
-
-**Note:** V4.0 currently stores tasks in memory. Tasks are not saved after the program exits.
